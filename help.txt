@@ -1,0 +1,3 @@
+git clone --recurse-submodules --shallow-submodules --filter=blob:limit=128k --depth=1 https://github.com/KnollFrank/OpenDeliveryRouteNavigatorBasedOnOrganicMaps.git
+Settings -> Build, Execution, Deployment -> Gradle-Android Compiler -> Command-line Options: -Parm64 -Px86_64
+
